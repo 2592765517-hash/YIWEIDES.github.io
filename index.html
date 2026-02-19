@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>粉发旗袍女孩 - 角色卡（网络版）</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&display=swap');
+        
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body {
+            font-family: 'Noto Sans SC', system-ui, sans-serif;
+            background: linear-gradient(135deg, #0f0a14, #1a1224);
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 15px;
+        }
+        .card {
+            width: 100%;
+            max-width: 480px;
+            background: #1f1428;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 25px 60px rgba(200, 50, 130, 0.5);
+            border: 3px solid #e6398c;
+        }
+        .portrait {
+            width: 100%;
+            height: 580px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.4s ease;
+        }
+        .portrait:hover {
+            transform: scale(1.04);
+        }
+        .info {
+            padding: 30px 25px;
+            text-align: center;
+        }
+        h1 {
+            font-size: 32px;
+            color: #ff99cc;
+            text-shadow: 0 0 12px #ff3399;
+            margin-bottom: 20px;
+        }
+        .detail {
+            margin: 14px 0;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+        .label {
+            color: #ffccdd;
+            font-weight: 700;
+            margin-right: 8px;
+        }
+        .value {
+            color: #ff99cc;
+        }
+        .footer {
+            padding: 18px;
+            background: #2a1b35;
+            text-align: center;
+            font-size: 14px;
+            color: #ff99cc;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <!-- ★★★★★ 这里替换成你的图片直链URL ★★★★★ -->
+        <!-- 示例：https://i.ibb.co/xxxxxx/粉发女孩.png  或 https://imgbox.com/xxxxxx.jpg -->
+        <img src="https://example.com/your-image.jpg" 
+             alt="粉发湿身旗袍女孩" 
+             class="portrait"
+             onerror="this.src='https://picsum.photos/480/580?random=1'; this.alt='占位图（原图加载失败）';">
+
+        <div class="info">
+            <h1>粉发旗袍女孩</h1>
+            
+            <div class="detail">
+                <span class="label">头发颜色：</span>
+                <span class="value">粉紫渐变长发</span>
+            </div>
+            <div class="detail">
+                <span class="label">眼睛颜色：</span>
+                <span class="value">魅惑紫水晶</span>
+            </div>
+            <div class="detail">
+                <span class="label">服装：</span>
+                <span class="value">紫色高开叉旗袍 + 白色毛皮披肩</span>
+            </div>
+            <div class="detail">
+                <span class="label">场景：</span>
+                <span class="value">中式古风房间 · 红灯笼氛围</span>
+            </div>
+            <div class="detail">
+                <span class="label">特色：</span>
+                <span class="value">湿身光泽 · 诱人表情 · 丰满身材</span>
+            </div>
+        </div>
+        
+        <div class="footer">
+            ✨ 网络直链版 · 随时分享给朋友 ✨
+        </div>
+    </div>
+</body>
+</html>
